@@ -1,0 +1,30 @@
+LELO V6 — UI AND AVAILABILITY REGRESSION
+
+test_marketplace (test_app.Flow.test_marketplace) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 1.908s
+
+OK
+
+PASS Empty production state / no seed listings
+PASS Header sign-up opens registration
+PASS New host promotion opens real authentication
+PASS Registration form, email token verification and sign-in
+PASS Host photo upload and listing submission
+PASS Admin review and publication
+PASS Search filters actual database listings
+PASS Navigation and category cards filter listings
+PASS Real date and time availability search and reset
+PASS Saved listings
+PASS Hourly reservation and address reveal after booking
+PASS Reserved hours disabled in UI
+PASS Cancellation releases reservation and hides private address
+PASS No horizontal overflow at 320px
+PASS No horizontal overflow at 390px
+PASS No horizontal overflow at 768px
+PASS No horizontal overflow at 1440px
+PASS No JavaScript page errors
+18 browser checks passed. Browser-to-API bridge used; native navigation and cookie transport not verified.
+
+Additional API assertions verify date and time availability, invalid search date, missing date, occupied slots, adjacent free slots, and the local hero image endpoint. Test users and listings are isolated from production. Screenshots use test SMTP configuration. No live SMTP, payment, native cookie transport, Windows or production hosting verified.
